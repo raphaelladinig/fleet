@@ -23,6 +23,7 @@
           [
             ".claude/skills"
             ".codex/skills"
+            ".gemini/config/skills"
           ]
       );
     };
