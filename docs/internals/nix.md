@@ -16,8 +16,9 @@ Claude Code and Codex come from numtide's `llm-agents` flake in
 binary cache matches. Run `nix flake update llm-agents` to pick up new releases.
 
 Agent skills come from t3dotgg's `tstack` flake input. `modules/ai/skills.nix`
-links every directory under its `skills/` into `~/.claude/skills` and
-`~/.codex/skills`. Run `nix flake update tstack` to pick up new releases.
+links every directory under its `skills/` into `~/.claude/skills`,
+`~/.codex/skills`, and `~/.gemini/config/skills`. Run `nix flake update tstack`
+to pick up new releases.
 
 ## nixpkgs
 
