@@ -9,6 +9,7 @@
       home.file = {
         ".codex/AGENTS.md".source = instructions;
         ".claude/CLAUDE.md".source = instructions;
+        ".gemini/AGENTS.md".source = instructions;
       };
     };
 }
