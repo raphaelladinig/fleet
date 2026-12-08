@@ -39,8 +39,8 @@ internals file for an area before changing it.
   `modules/app-preferences.nix`, `modules/fonts.nix`, and `modules/homebrew/`.
 - `modules/ai/` installs agent instructions and skills.
   `modules/ai/agents-md/AGENTS.md` is the global instruction file it links into
-  `~/.claude/CLAUDE.md` and `~/.codex/AGENTS.md`. It does not apply to this
-  repository.
+  `~/.claude/CLAUDE.md`, `~/.codex/AGENTS.md`, and `~/.gemini/AGENTS.md`. It
+  does not apply to this repository.
 - `modules/_lib/` holds helper functions. Import them explicitly.
 - `modules/templates/` exposes the reusable Nix base from
   `modules/templates/_nix-base/`.
