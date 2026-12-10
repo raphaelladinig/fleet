@@ -21,6 +21,7 @@
             ) skills
           )
           [
+            ".agents/skills"
             ".claude/skills"
             ".codex/skills"
             ".gemini/config/skills"
