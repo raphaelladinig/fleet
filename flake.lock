@@ -353,11 +353,11 @@
     "tstack": {
       "flake": false,
       "locked": {
-        "lastModified": 1794396782,
-        "narHash": "sha256-1N0fxvcM44NcGOZeYJiX/EAJuI9GoAj5rEXmu7mJc3w=",
+        "lastModified": 1796465767,
+        "narHash": "sha256-Fj1dlNlhsz0oNF0BhTE1S94HidufWLdor3Xd5L8WXcY=",
         "owner": "t3dotgg",
         "repo": "tstack",
-        "rev": "11e37a74d0a6868c121cd0910ab2b3bd9873b92a",
+        "rev": "1a1d7b076a633d31a33b2f3b984b7f9a9351246d",
         "type": "github"
       },
       "original": {
