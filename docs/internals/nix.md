@@ -9,16 +9,11 @@ evaluates each full system, Home Manager included, without building it. A
 flake check would not fit here, because `nix flake check` builds checks and
 `systems` covers every system in `lib.systems.flakeExposed`.
 
-## Agent tools and skills
+## Agent tools
 
 Claude Code and Codex come from numtide's `llm-agents` flake in
 `modules/apps/llm-agents.nix`. It leaves its nixpkgs unfollowed so numtide's
 binary cache matches. Run `nix flake update llm-agents` to pick up new releases.
-
-Agent skills come from t3dotgg's `tstack` flake input. `modules/ai/skills.nix`
-links every directory under its `skills/` into `~/.agents/skills`,
-`~/.claude/skills`, `~/.codex/skills`, and `~/.gemini/config/skills`. Run
-`nix flake update tstack` to pick up new releases.
 
 ## nixpkgs
 
