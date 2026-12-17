@@ -65,8 +65,8 @@ internals file for an area before changing it.
 - Declare cross-aspect `dotfiles.*` flags in `modules/defaults.nix` so consumers
   can read them when the providing aspect is absent. Follow the KeePassXC flag
   pattern. Keep feature-local options in their owning module.
-- Fish, Neovim, and agent instructions use Nix-managed files through
-  `home.file` with relative source paths. Edits require a rebuild and
+- Fish, Neovim, agent instructions, and agent skills use Nix-managed files
+  through `home.file` with relative source paths. Edits require a rebuild and
   activation.
 
 ## Verifying
@@ -109,7 +109,7 @@ committing.
 
 | File | Read it when you change |
 | --- | --- |
-| [Nix and flake inputs](docs/internals/nix.md) | Flake inputs, the `just check` recipe, `llm-agents`, `tstack` skills, nixpkgs settings, Home Manager backups, garbage collection, or the Nix base template |
+| [Nix and flake inputs](docs/internals/nix.md) | Flake inputs, the `just check` recipe, `llm-agents`, nixpkgs settings, Home Manager backups, garbage collection, or the Nix base template |
 | [App preferences](docs/internals/app-preferences.md) | Scalar app defaults, app-owned settings files such as KeePassXC and LinearMouse, the quit, reopen, and run-as-user helpers, restarting upgraded casks, or Safari AutoFill |
 | [macOS](docs/internals/macos.md) | Dock apps, menu bar items, power settings, or the Colemak-DH layout and input sources |
 | [Helium](docs/internals/helium.md) | Helium preferences, extensions and the device management profile, or Dark Reader settings |

@@ -304,8 +304,7 @@
         "llm-agents": "llm-agents",
         "nix-homebrew": "nix-homebrew",
         "nixpkgs-stable": "nixpkgs-stable",
-        "nixpkgs-unstable": "nixpkgs-unstable",
-        "tstack": "tstack"
+        "nixpkgs-unstable": "nixpkgs-unstable"
       }
     },
     "systems": {
@@ -320,22 +319,6 @@
       "original": {
         "owner": "nix-systems",
         "repo": "default",
-        "type": "github"
-      }
-    },
-    "tstack": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1797225307,
-        "narHash": "sha256-blRWDuVEZqPaUfKtJ8UyccS62Sg5TQK5dg1cA+7g3GA=",
-        "owner": "t3dotgg",
-        "repo": "tstack",
-        "rev": "b4260d887cf22bd26617cdf86847138577d46414",
-        "type": "github"
-      },
-      "original": {
-        "owner": "t3dotgg",
-        "repo": "tstack",
         "type": "github"
       }
     }
